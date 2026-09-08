@@ -5,7 +5,7 @@ function addition(a, b) {
 
 function subtraction(a, b) {
   return a - b;
-}
+} 
 
 console.log(addition(10, 5));
 console.log(subtraction(10, 5));
