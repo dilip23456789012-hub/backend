@@ -14,9 +14,9 @@ app.get("/", (req, res) => {
 });
 
 // About route
-app.get("/about", (req, res) => {
-    res.send("Learning Node.js and Express.js");
-});
+// app.get("/about", (req, res) => {
+//     res.send("Learning Node.js and Express.js");
+// });
 
 // Import student routes
 const studentRoutes = require("./routes/studentRoutes");
