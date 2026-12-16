@@ -53,7 +53,7 @@ app.delete("/users/:id", (req, res) => {
     });
 });
 
-// Start server
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
+// // Start server
+// app.listen(PORT, () => {
+//     console.log(`Server running on port ${PORT}`);
+// });
