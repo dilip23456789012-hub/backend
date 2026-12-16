@@ -13,7 +13,7 @@ eventEmitter.on("lunch", () => {
 });
 
 eventEmitter.emit("lunch");
-eventEmitter.emit("lunch");
+eventEmitter.emit("lunch"); 
 
 console.log("free memory:"+os.freemem());
 console.log("total memory:",+os.totalmem());
