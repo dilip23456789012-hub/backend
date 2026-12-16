@@ -11,5 +11,5 @@ eventEmitter.on("lunch", () => {
     console.log("Welcome");
 });
 
-eventEmitter.emit("lunch");
-eventEmitter.emit("lunch");yes
+// eventEmitter.emit("lunch");
+// eventEmitter.emit("lunch");yes
