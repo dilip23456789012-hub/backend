@@ -1,10 +1,7 @@
-const http = require("http");
+ram = {
+    name: "ram",
+    Lnumber:1,
+    developer: GPUExternalTexture
 
-const server = http.createServer((req, res) => {
-  console.log(req.method);
-
-  res.write("Hello, Welcome to Node.js!\n");
-  res.end("Request received");
-});
-
-server.listen(3001);
+}
+module.exports = ram;
